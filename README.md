@@ -1,12 +1,23 @@
-# miseshare
+<h1 align="center">miseshare</h1>
 
-A deliberately small, open-source screen and file sharing service. Create a room, send a link, and let several participants share at once—no accounts, installs, or persisted room history.
+<p align="center">
+  A deliberately small, open-source screen and file sharing service.<br>
+  Create a room, send a link, and let several participants share at once: no accounts, installs, or persisted room history.
+</p>
 
-<p align="center"><a href="https://miseshare.vercel.app">Open Miseshare</a> · <a href="#run-it-locally">Run locally</a> · <a href="#configuration">Configuration</a></p>
+<p align="center">
+  <a href="https://miseshare.vercel.app">Open Miseshare</a> ·
+  <a href="#run-it-locally">Run locally</a> ·
+  <a href="#configuration">Configuration</a>
+</p>
 
-<p align="center"><a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a></p>
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a>
+</p>
 
-<p align="center"><a href="https://miseshare.vercel.app"><img src=".github/images/miseshare.png" width="800" alt="Miseshare room creation and sharing interface"></a></p>
+<p align="center">
+  <a href="https://miseshare.vercel.app"><img src=".github/images/miseshare.png" width="800" alt="Miseshare room creation and sharing interface"></a>
+</p>
 
 To share your screen or files, open the app, create a room, and send its link to the other participants.
 
