@@ -294,7 +294,11 @@ function createLocalPresentation(stream: MediaStream, settings: RoomStreamSettin
       stream,
       videoTrack: text.videoTrack,
       codec: TEXT_CODEC_ID,
-      start: () => text.start(),
+      start: async () => {
+        // A track captured for a video preset keeps its width/height cap; replacing the constraint set lifts it.
+        await videoTrack?.applyConstraints({ frameRate: { ideal: settings.frameRate, max: 12 } }).catch(() => {});
+        await text.start();
+      },
       updateSettings: (next) => { if (next.codec === TEXT_CODEC_ID) text.updateSettings(next); },
       connect: (participantId, channel) => text.connect(participantId, channel),
       disconnect: (participantId) => text.disconnect(participantId),
