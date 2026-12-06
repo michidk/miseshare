@@ -680,7 +680,7 @@ body[data-screen="room"] .site-header { width: min(1440px, calc(100% - 48px)); h
 .stream-card.host-stream { border-color: rgba(86,116,255,.72); box-shadow: 0 0 0 2px rgba(49,88,245,.13), 0 14px 34px rgba(21,23,29,.17); }
 .stream-card.voice-only { border: 2px solid rgba(255,82,91,.92); box-shadow: 0 0 0 3px rgba(255,82,91,.14), 0 14px 34px rgba(21,23,29,.2); }
 .stream-card-media { aspect-ratio: 16 / 9; position: relative; overflow: hidden; display: grid; place-items: center; background: radial-gradient(circle at 50% 48%, #282c34, #17191e 70%); }
-.stream-card-media video, .stream-card-media canvas { width: 100%; height: 100%; display: block; object-fit: contain; background: #15171b; }
+.stream-card-media video, .stream-card-media canvas { width: 100%; height: 100%; position: absolute; inset: 0; display: block; object-fit: contain; background: #15171b; }
 .voice-avatar-stage { width: 100%; height: 100%; position: relative; display: grid; place-items: center; background: radial-gradient(circle at 50% 46%, #343944 0, #24272f 48%, #17191e 78%); }
 .voice-avatar-stage::before { width: clamp(138px, 23vw, 226px); aspect-ratio: 1; position: absolute; content: ''; border: 1px solid rgba(255,102,109,.24); border-radius: 50%; box-shadow: 0 0 55px rgba(255,82,91,.12); }
 .voice-avatar-stage strong { position: absolute; bottom: 12%; color: rgba(255,255,255,.7); font-size: 9px; font-weight: 750; letter-spacing: .16em; text-transform: uppercase; }
